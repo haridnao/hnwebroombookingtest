@@ -1,0 +1,6 @@
+{
+  "name": "RoomCraft 3D",
+  "description": "ระบบตรวจสอบและจองห้องเรียนแบบ Interactive 3D Low-Poly เชื่อมต่อ Google Sheets และ Google Apps Script",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
